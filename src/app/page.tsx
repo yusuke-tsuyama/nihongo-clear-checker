@@ -373,7 +373,7 @@ export default function HomePage() {
           <AppIcon size={16} />
           <span className="font-display font-medium" style={{ color: "var(--ink-soft)" }}>日本語クリアチェッカー</span>
         </div>
-        <p>© {new Date().getFullYear()} 合同会社リベルダード. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} YUSUKE TSUYAMA. All rights reserved.</p>
         <p>
           <button onClick={() => setShowTerms(true)} className="underline underline-offset-2 hover:opacity-70 transition-opacity">利用規約</button>
           {" · "}

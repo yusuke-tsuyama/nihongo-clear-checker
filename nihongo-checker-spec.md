@@ -4,7 +4,7 @@
 
 ## 1. アプリ概要・技術スタック
 
-日本語の文章を診断し、3パターンでリライトするWebアプリ。運営: 合同会社リベルダード。
+日本語の文章を診断し、3パターンでリライトするWebアプリ。運営: YUSUKE TSUYAMA（個人）。
 
 - フレームワーク: Next.js 14.2.5（App Router）/ React 18 / TypeScript 5
 - スタイル: Tailwind CSS 3.4
