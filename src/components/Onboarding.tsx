@@ -111,7 +111,7 @@ export default function Onboarding({ onComplete, mode = "onboarding" }: Props) {
             日本語クリアチェッカー
           </div>
           <div style={{ fontSize: "0.8rem", color: "rgba(255,255,255,0.5)", marginTop: "0.5rem", opacity: visible ? 1 : 0, transition: "opacity 0.6s ease 0.5s" }}>
-            provided by 合同会社リベルダード
+            provided by YUSUKE TSUYAMA
           </div>
           <div style={{ marginTop: "2rem", padding: "0.75rem 1.25rem", background: "rgba(255,255,255,0.08)", borderRadius: "0.75rem", maxWidth: 320, opacity: visible ? 1 : 0, transition: "opacity 0.6s ease 0.7s" }}>
             <div style={{ fontSize: "0.7rem", color: "rgba(255,255,255,0.4)", marginBottom: "0.4rem", textTransform: "uppercase", letterSpacing: "0.06em" }}>更新履歴</div>
@@ -154,7 +154,7 @@ export default function Onboarding({ onComplete, mode = "onboarding" }: Props) {
                 <p style={{ color: "var(--ink-muted)", fontSize: "0.72rem" }}>最終更新日：2026年8月28日</p>
                 <section>
                   <strong style={{ color: "var(--ink)", display: "block", marginBottom: 4 }}>第1条（目的）</strong>
-                  本サービス「日本語クリアチェッカー」は、合同会社リベルダードが提供する日本語文章の診断・改善支援ツールです。
+                  本サービス「日本語クリアチェッカー」は、YUSUKE TSUYAMAが個人として運営する日本語文章の診断・改善支援ツールです。
                 </section>
                 <section>
                   <strong style={{ color: "var(--ink)", display: "block", marginBottom: 4 }}>第2条（利用条件）</strong>
@@ -185,11 +185,11 @@ export default function Onboarding({ onComplete, mode = "onboarding" }: Props) {
                 </section>
                 <section>
                   <strong style={{ color: "var(--ink)", display: "block", marginBottom: 4 }}>第8条（免責事項）</strong>
-                  本サービスの利用によって生じた損害について、当社は責任を負いかねます。必要に応じて専門家にご相談ください。
+                  本サービスの利用によって生じた損害について、運営者は責任を負いかねます。必要に応じて専門家にご相談ください。
                 </section>
                 <section>
                   <strong style={{ color: "var(--ink)", display: "block", marginBottom: 4 }}>第9条（お問い合わせ）</strong>
-                  合同会社リベルダード　メール：info@liberdade.sakura.ne.jp
+                  運営者：YUSUKE TSUYAMA　メール：tsuyama1208@gmail.com
                 </section>
                 <button onClick={() => setShowTermsFull(false)} style={{ color: "var(--accent)", fontSize: "0.8rem", textDecoration: "underline", background: "none", border: "none", cursor: "pointer" }}>
                   ▲ 閉じる
@@ -203,7 +203,7 @@ export default function Onboarding({ onComplete, mode = "onboarding" }: Props) {
                 <ul style={{ fontSize: "0.82rem", color: "var(--ink-soft)", lineHeight: 1.9 }} className="space-y-2">
                   {[
                     "個人情報・機密情報を含む文章は入力しないでください。",
-                    "入力文章はAI診断のためClaude APIへ送信されます。「履歴に保存する」を選択しない限り、当社データベースには保存されません。",
+                    "入力文章はAI診断のためClaude APIへ送信されます。「履歴に保存する」を選択しない限り、運営者のデータベースには保存されません。",
                     "クリアポイントや文字数上限の拡張などの機能を使うには、ログインが必要です。",
                     "診断・リライト結果は、選択すれば「公開リライト事例」として投稿・公開できます（公開時は個人情報を含めないでください）。",
                     "診断結果はAIによるものであり、参考情報としてご活用ください。",
