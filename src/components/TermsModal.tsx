@@ -136,7 +136,7 @@ export default function TermsModal({ onClose, initialTab = "terms" }: Props) {
 
             <section>
               <h3 className="font-semibold mb-1" style={{ color: "var(--ink)" }}>第9条（お問い合わせ）</h3>
-              <p>本規約に関するお問い合わせは、運営者（YUSUKE TSUYAMA）までご連絡ください。<br />メール：tsuyama1208@gmail.com</p>
+              <p>本規約に関するお問い合わせは、運営者（YUSUKE TSUYAMA）までご連絡ください。<br />メール：la-promenade@hotmail.co.jp</p>
             </section>
           </div>
         ) : (
@@ -223,7 +223,7 @@ export default function TermsModal({ onClose, initialTab = "terms" }: Props) {
 
             <section>
               <h3 className="font-semibold mb-1" style={{ color: "var(--ink)" }}>第9条（お問い合わせ）</h3>
-              <p>プライバシーポリシーに関するお問い合わせは、運営者（YUSUKE TSUYAMA）までご連絡ください。<br />メール：tsuyama1208@gmail.com</p>
+              <p>プライバシーポリシーに関するお問い合わせは、運営者（YUSUKE TSUYAMA）までご連絡ください。<br />メール：la-promenade@hotmail.co.jp</p>
             </section>
           </div>
         )}
