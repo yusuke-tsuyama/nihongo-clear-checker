@@ -189,7 +189,7 @@ export default function Onboarding({ onComplete, mode = "onboarding" }: Props) {
                 </section>
                 <section>
                   <strong style={{ color: "var(--ink)", display: "block", marginBottom: 4 }}>第9条（お問い合わせ）</strong>
-                  運営者：YUSUKE TSUYAMA　メール：tsuyama1208@gmail.com
+                  運営者：YUSUKE TSUYAMA　メール：la-promenade@hotmail.co.jp
                 </section>
                 <button onClick={() => setShowTermsFull(false)} style={{ color: "var(--accent)", fontSize: "0.8rem", textDecoration: "underline", background: "none", border: "none", cursor: "pointer" }}>
                   ▲ 閉じる
